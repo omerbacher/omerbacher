@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=240&section=header&text=Omer%20Bacher&fontSize=46&fontColor=ffffff&animation=fadeIn&desc=Backend%20%7C%20Systems%20%7C%20AWS&descSize=20&descAlignY=65"/>
 
 🎓 **B.Sc. Computer Science student**
-The Academic College of Tel Aviv–Yaffo
+at The Academic College of Tel Aviv–Yaffo
 
 💻 Interested in **backend development, systems programming, and building real software systems**
 
@@ -19,7 +19,9 @@ The Academic College of Tel Aviv–Yaffo
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1f4037,100:99f2c8&height=120&section=header&text=C%2B%2B%20Game%20Engine&fontSize=30&fontColor=ffffff"/>
 </a>
 
-Console game engine implementing object-oriented architecture, deterministic save/load replay mechanics, and dynamic level loading from metadata.
+Console game engine implementing object-oriented architecture, **dynamic memory management**, deterministic save/load replay mechanics, and dynamic level loading from metadata.
+
+**Tech:** C++, Object-Oriented Programming, Dynamic Memory Management, Game Engine Architecture
 
 <br>
 
@@ -30,6 +32,9 @@ Console game engine implementing object-oriented architecture, deterministic sav
 </a>
 
 Fully serverless backend built with AWS Lambda, API Gateway, DynamoDB, SNS and S3 supporting scalable REST APIs and asynchronous workflows.
+Includes **Amazon Rekognition integration for automated image-based validation.**
+
+**Tech:** AWS Lambda, API Gateway, DynamoDB, SNS, S3, Amazon Rekognition
 
 ---
 
@@ -46,7 +51,7 @@ Systems programming and object-oriented design
 Scripting and backend utilities
 
 **AWS**
-Serverless backend architecture (Lambda, API Gateway, DynamoDB, SNS, S3)
+Serverless backend architecture (Lambda, API Gateway, DynamoDB, SNS, S3, Rekognition)
 
 **Git**
 Version control and collaborative development
